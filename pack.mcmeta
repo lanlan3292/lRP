@@ -8,7 +8,7 @@
 		],
 		"min_format": 34,
 		"max_format": [
-			89,
+			104,
 			0
 		]
 	},
@@ -20,7 +20,7 @@
 					16
 				],
 				"max_format": [
-					99,
+					999,
 					0
 				],
 				"formats": [
